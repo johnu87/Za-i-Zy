@@ -6,7 +6,7 @@
 
 - **[Windows 2.4.7 — установщик EXE (рекомендуется)](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.7/Za-i-Zy-Setup-2.4.7-x64.exe):** один файл, установка для текущего пользователя, ярлык на рабочем столе и в меню «Пуск». Для перехода с 2.4.6 установите его один раз. Подписка сохраняется, далее проверка обновлений при запуске или через меню «Обновить программу», установка по вашему нажатию.
 - **[Windows 2.4.7 — переносимая версия ZIP](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.7/Za-i-Zy-Windows-v2.4.7.zip):** скачайте ZIP, распакуйте целиком и запустите `Za-i-Zy-Windows.exe`. Для встроенных обновлений нужен Setup.
-- **[Android 2.4.6 (ARM64)](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.6/Za-i-Zy-Android-2.4.6-arm64.apk):** скачайте APK (Android 7.0+) и установите приложение. Для обновлений используйте сборки с той же цифровой подписью.
+- **[Android 2.4.6 (ARM64)](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.6/Za-i-Zy-Android-2.4.6-arm64.apk):** скачайте APK (Android 7.0+) и установите приложение. **Важно:** в Android 2.4.6 не используйте встроенную кнопку проверки обновлений: она обращается к репозиторию v2rayNG, а не Za i Zy. Устанавливайте только APK Za i Zy из этого репозитория с той же цифровой подписью.
 
 [Windows 2.4.7: описание, исходники и SHA-256](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.7) · [Android и Windows 2.4.6: предыдущий выпуск](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.6).
 
