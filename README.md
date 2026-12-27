@@ -6,11 +6,11 @@
 
 | Устройство | Рекомендуемая загрузка | Версия |
 | --- | --- | --- |
-| Android (ARM64, Android 7.0+) | **[Скачать APK](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.13/Za-i-Zy-Android-2.4.13-arm64.apk)** | 2.4.13 |
+| Android (ARM64, Android 7.0+) | **[Скачать APK](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.14/Za-i-Zy-Android-2.4.14-arm64.apk)** | 2.4.14 |
 | Windows x64 | **[Скачать Setup.exe](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.10/Za-i-Zy-Setup-2.4.10-x64.exe)** | 2.4.10 |
 | Windows x64 (переносимый вариант) | [Скачать ZIP](https://github.com/johnu87/Za-i-Zy/releases/download/v2.4.10/Za-i-Zy-Windows-v2.4.10.zip) | 2.4.10 |
 
-Описание, исходники и SHA-256: [Android 2.4.13](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.13) · [Windows 2.4.10](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.10).
+Описание, исходники и SHA-256: [Android 2.4.14](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.14) · [Windows 2.4.10](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.10).
 
 - **Android:** скачайте APK и установите поверх предыдущей версии, чтобы сохранить данные. Установку подтверждает Android. В приложении есть проверка обновлений из официального репозитория Za i Zy.
 - **Windows:** скачайте один Setup.exe. Установка для текущего пользователя, ярлыки на рабочем столе и в меню «Пуск». Подписка сохраняется. В установленном приложении есть проверка обновлений. Если старая версия не получает обновление, установите актуальный Setup вручную один раз.
@@ -20,7 +20,7 @@
 
 ## История стабильных версий
 
-[2.4.13](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.13) · [2.4.10](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.10) · [2.4.8](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.8) · [2.4.7](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.7) · [2.4.6](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.6).
+[2.4.14](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.14) · [2.4.13](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.13) · [2.4.10](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.10) · [2.4.8](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.8) · [2.4.7](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.7) · [2.4.6](https://github.com/johnu87/Za-i-Zy/releases/tag/v2.4.6).
 
 [Все опубликованные релизы](https://github.com/johnu87/Za-i-Zy/releases). Старые стабильные файлы сохраняются; черновики не предназначены для скачивания пользователями. Android может потребовать переустановку при откате: заранее сохраните ссылки подписок и настройки. **Важно:** в Android 2.4.6 не используйте старую кнопку проверки обновлений: она обращается к репозиторию v2rayNG, а не Za i Zy. Устанавливайте только APK Za i Zy из этого репозитория с той же цифровой подписью.
 
